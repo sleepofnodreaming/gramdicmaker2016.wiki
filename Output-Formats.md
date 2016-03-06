@@ -1,0 +1,23 @@
+# JSON
+
+You can get `DictionaryCollector`'s contents in two `json` types: extended and normal. Normal is recommended when you just want to get a dic, and an extended format contains additional info necessary for machine learning purposes. 
+
+## Normal JSON
+
+To get a normal JSON with a paradigm's lexemes, call `get_extended_paradigm()` method of the collector. The format:
+
+```
+[ 
+ {
+  "дертіміз.": {
+   ".ге": {
+    "freq": 1, 
+    "gr": [
+     "sg,dat"
+    ]
+   }
+  }
+ }, 
+...
+]
+```
