@@ -9,8 +9,10 @@ from grdicmaker_api import DataTransformer
 dc = DictionaryCollector(u"paradigms.txt", u"conversions.txt", agglutinative=True)
 ```
 
-If there are no conversions, the second arg should look this way:
-
-`dc = DictionaryCollector(u"paradigms.txt", u"", agglutinative=True)`
+If there's no conversion, the second arg can be omitted.
 
 The last argument, `agglutinative`, should equal to `True` if agglutinational model is leading in a language (and `False`, otherwise). 
+
+If you do not want to process some paradigms, you can specify their names in an array:
+
+`dc = DictionaryCollector(u"paradigms.txt", relevantParadigms=["V-hard"], agglutinative=True)`
