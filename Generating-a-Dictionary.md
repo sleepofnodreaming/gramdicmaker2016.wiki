@@ -16,3 +16,10 @@ The last argument, `agglutinative`, should equal to `True` if agglutinational mo
 If you do not want to process some paradigms, you can specify their names in an array:
 
 `dc = DictionaryCollector(u"paradigms.txt", relevantParadigms=["V-hard"], agglutinative=True)`
+
+Then you'll need a list of corpus' tokens or a frequency distribution. To get a graft, you should use `process_word_list()` or `process_freq_dist()`, respectively:
+
+`dc.process_freq_dist(wordList)`
+
+Here you are, a draft is collected! Now you can apply a filter to it or export it to `.txt` or `.json`.
+ 
