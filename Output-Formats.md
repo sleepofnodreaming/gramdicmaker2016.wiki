@@ -4,7 +4,7 @@ You can get `DictionaryCollector`'s contents in two `json` types: extended and n
 
 ## Normal JSON
 
-To get a normal JSON with a paradigm's lexemes, call `get_extended_paradigm()` method of the collector. The format:
+To get a normal JSON with a paradigm's lexemes, call `get_paradigm()` method of the collector. The format:
 
 ```
 [ 
@@ -18,6 +18,31 @@ To get a normal JSON with a paradigm's lexemes, call `get_extended_paradigm()` m
    }
   }
  }, 
+...
+]
+```
+
+## Extended JSON
+
+To get an extended `json` structure, call `get_extended_paradigm()` method. 
+
+The format:
+
+```
+[
+ {
+  "lex": {
+   "дертіміз.": {
+    ".ге": {
+     "freq": 1, 
+     "gr": [
+      "sg,dat"
+     ]
+    }
+   }
+  }, 
+  "paradigm": "N-soft"
+ },
 ...
 ]
 ```
