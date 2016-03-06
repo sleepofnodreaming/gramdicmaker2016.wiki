@@ -23,7 +23,7 @@ Then you'll need a list of corpus' tokens or a frequency distribution. To get a 
 
 Here you are, a draft is collected! Now you can apply a filter to it or export it to `.txt` or `.json`.
 
-# Export facilities
+# Data export facilities
 
 The class named `DataExportManager` provides various data export tools. It contains functions exporting the data to `json` or plain text. The methods you need are:
 
