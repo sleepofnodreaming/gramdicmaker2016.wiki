@@ -2,7 +2,7 @@
 
 You can get `DictionaryCollector`'s contents in two `json`-like formats: extended and normal. Normal is recommended when you just want to get a dic (and looks like a standard export to JSON!), and an extended format contains additional info necessary for machine learning purposes. 
 
-## 'Normal' format
+## "Normal" format
 
 To get a normal JSON with a paradigm's lexemes, call `get_paradigm()` method of the collector. The format:
 
