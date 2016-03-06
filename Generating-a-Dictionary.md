@@ -22,4 +22,14 @@ Then you'll need a list of corpus' tokens or a frequency distribution. To get a 
 `dc.process_freq_dist(wordList)`
 
 Here you are, a draft is collected! Now you can apply a filter to it or export it to `.txt` or `.json`.
- 
+
+# Export facilities
+
+The class named `DataExportManager` provides various data export tools. It contains functions exporting the data to `json` or plain text. The methods you need are:
+
+```
+DataExportManager.export_to_jsons(source, dstDir)
+DataExportManager.export_to_txt(source, dstDir)
+```
+
+Both functions save all the data to a dictionary `dstDir`, saving each paradigm's dic to a separate file. A name of each file is formed from a name of a paradigm (plus extension); if a file with the name exists, it is going to be rewritten.
