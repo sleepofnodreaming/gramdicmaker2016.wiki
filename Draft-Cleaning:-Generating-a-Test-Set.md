@@ -1,6 +1,6 @@
-# What I need to Create a Data Set?
+# What Data Do I need to Create a Data Set?
 
-If you want to create your own training set, you'll need the following data:
+If you want to create your own training set, you'll need the following:
 
 * A dictionary to evaluate an output. Generally, it may be stored in any format you like, but the standard ones are in the YAML format (you can see dictionary examples in a folder: `evaltools/dictionaries`);
 * A corpus of texts and a UniParser grammar to collect a training dictionary draft (see [this](https://github.com/sleepofnodreaming/gramdicmaker2016/wiki/Generating-a-Dictionary)). 
@@ -16,7 +16,6 @@ evaltools.lookups.LookupDicUdmurt
 evaltools.lookups.LookupDicAlbanian
 evaltools.lookups.LookupDicKZ
 evaltools.lookups.LookupDicKatharevousa
-
 ```
 
-If they do not fit, you can use an YAML dic or create your own one, deriving it from `evaltools.lookups.LookupDic`. 
+If they do not fit, you can read an appropriate YAML dic with the standard `evaltools.lookups.LookupDic` or create your own class having the `lookup()` method.
