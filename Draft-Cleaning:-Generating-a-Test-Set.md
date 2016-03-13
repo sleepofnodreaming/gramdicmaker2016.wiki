@@ -1,4 +1,4 @@
-# What Data Do I need to Create a Data Set?
+# What Data Do I Need to Create a Data Set?
 
 If you want to create your own training set, you'll need the following:
 
