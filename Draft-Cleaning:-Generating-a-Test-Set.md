@@ -7,7 +7,7 @@ If you want to create your own training set, you'll need the following:
 
 # And How the Evaluation's Performed?
 
-First, you should create a lookup object instance. This is an object having a `lookup()` method with two args: a lexeme and a paradigm name. The return is a boolean: whether the lexeme belongs to the paradigm.
+First, you should create a lookup object instance. This is an object having a `look_up()` method with two args: a lexeme and a paradigm name. The return is a boolean: whether the lexeme belongs to the paradigm.
 
 Some dictionaries are provided from "out of the box":
 
@@ -18,4 +18,4 @@ evaltools.lookups.LookupDicKZ
 evaltools.lookups.LookupDicKatharevousa
 ```
 
-If they do not fit, you can read an appropriate YAML dic with the standard `evaltools.lookups.LookupDic` or create your own class having the `lookup()` method.
+If they do not fit, you can read an appropriate YAML dic with the standard `evaltools.lookups.LookupDic` or create your own class having the `look_up()` method.
