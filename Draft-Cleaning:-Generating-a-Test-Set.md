@@ -19,3 +19,5 @@ evaltools.lookups.LookupDicKatharevousa
 ```
 
 If they do not fit, you can read an appropriate YAML dic with the standard `evaltools.lookups.LookupDic` or create your own class having the `look_up()` method.
+
+Then you'll need a `DatasetAnnotator`'s method. I recommend you to use `DatasetAnnotator.create_testset()` method, but you may also need `DatasetAnnotator.annotate()`.
